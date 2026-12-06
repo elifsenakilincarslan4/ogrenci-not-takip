@@ -30,7 +30,6 @@ void yukle() {
     }
 }
 
-// Dosyaya yazar
 void kaydet() {
     ofstream f(DOSYA);
     for (const auto& o : ogrenciler)
